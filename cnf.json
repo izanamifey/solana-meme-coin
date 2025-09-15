@@ -1,0 +1,14 @@
+{
+  "chainId": 101,
+  "address": "address-example",
+  "symbol": "CNF",
+  "name": "Chill Fly",
+  "decimals": 9,
+  "logoURI": "https://raw.githubusercontent.com/cnf/main/logo.png",
+  "tags": ["meme", "community"],
+  "extensions": {
+    "website": "https://github.com/cnf",
+    "twitter": "https://twitter.com",
+    "description": "Chill Fly (CNF) is a meme coin for fun and community vibes."
+  }
+}
